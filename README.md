@@ -36,10 +36,13 @@ https://raw.githubusercontent.com/beOJZ/FlClash-AdBlock/main/flclash-adblock.js
 
 ## iOS Loon 配套用法
 
-iOS 端 Loon 无需替换整份订阅配置，也无需开启 MITM 解密，直接在现用配置的 **规则 → 远程规则** 中分别添加官方规则并将策略设为 `REJECT` 即可：
+iOS 端 Loon 无需替换整份订阅配置，直接在现用配置的 **规则 → 远程规则** 中添加本仓库提供的轻量过滤清单（约 878 条纯域名规则，仅 ~24 KB，避免触发 iOS 网络扩展 50 MiB 内存上限），策略设为 `REJECT`：
 
-- 秋风广告规则（No.Unwelcome）：`https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Loon-No.Unwelcome.module`（或在分流规则中按需引用域名列表）
-- anti-AD：`https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-surge.txt`（策略选 `REJECT`）
+```text
+https://raw.githubusercontent.com/beOJZ/FlClash-AdBlock/main/loon-adblock.list
+```
+
+该清单已过滤一键登录（如 `log1.cmpassport.com`）、加密 DNS、推送服务与 AI 关键域名（含 `ab.chatgpt.com`），不含共享 IP 或关键词规则。
 
 ## 自定义豁免域名
 
